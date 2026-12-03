@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-02T05:34:08-06:00",
+  "checked_at": "2026-12-03T09:35:07-06:00",
   "days_scanned": 3,
   "days_ok": 0,
   "errors": [
+    "03/12: SSLError: HTTPSConnectionPool(host='www.dof.gob.mx', port=443): Max retries exceeded with url: /index.php?year=2026&month=12&day=03 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIF",
     "02/12: SSLError: HTTPSConnectionPool(host='www.dof.gob.mx', port=443): Max retries exceeded with url: /index.php?year=2026&month=12&day=02 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIF",
-    "01/12: SSLError: HTTPSConnectionPool(host='www.dof.gob.mx', port=443): Max retries exceeded with url: /index.php?year=2026&month=12&day=01 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIF",
-    "30/11: SSLError: HTTPSConnectionPool(host='www.dof.gob.mx', port=443): Max retries exceeded with url: /index.php?year=2026&month=11&day=30 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIF"
+    "01/12: SSLError: HTTPSConnectionPool(host='www.dof.gob.mx', port=443): Max retries exceeded with url: /index.php?year=2026&month=12&day=01 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIF"
   ],
   "items": []
 }
